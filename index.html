@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>yo.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+  <audio id="bg-music" src="music.mp3" loop></audio>
+
+ 
+  <section id="start" class="page active">
+    <img src="intro.png" class="card" id="startImg" alt="Click to start">
+  </section>
+
+
+  <section id="question" class="page">
+    <img src="question.png" class="card" alt="Will you be my Valentine?">
+
+    <div class="buttons">
+      <img src="yes.png" class="btn" id="yesBtn" alt="Yes">
+      <img src="no.png" class="btn" id="noBtn" alt="No">
+    </div>
+  </section>
+
+
+  <section id="yes" class="page">
+    <img src="yes_result.png" class="card" alt="Yes result">
+    <h1></h1>
+    <p></p>
+    <button onclick="goTo('question')">uhh if u wanna go back click here</button>
+  </section>
+
+ 
+  <section id="no" class="page">
+    <img src="no_result.png" class="card" alt="No result">
+    <h1></h1>
+    <p></p>
+    <button onclick="goTo('question')">⬅ go back. now.</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
